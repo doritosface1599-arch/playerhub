@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "playerhub",
+  "version": "0.2.0",
+  "name": "Player Hub",
+  "description": "All-in-one menu: dashboard, waypoints, storage finder, deaths, trades, stats, team bank, recipes, sleep voting, friends.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.hub.HubMod"],
+    "client": ["com.example.hub.HubClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "fabric-api": "*"
+  }
+}
